@@ -187,6 +187,7 @@ public class PanillaPlugin extends JavaPlugin implements IPanilla {
                 containerCleaner = new com.ruinscraft.panilla.paper.v1_21_11.InventoryCleaner(this);
                 break;
             case 5023: //26.3
+            case 5136: //26.4
                 initLatest();
                 break;
             default:

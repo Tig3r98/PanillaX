@@ -14,7 +14,7 @@ dependencies {
     compileOnly project(':panillax-api')
     paperweight.paperDevBundle("1.21.11-R0.1-SNAPSHOT")
     implementation 'net.kyori:adventure-text-serializer-ansi:4.17.0' //required for building .11
-    implementation 'de.tr7zw:item-nbt-api:2.16.1'
+    implementation 'de.tr7zw:item-nbt-api:2.16.2'
 }
 
 java {
